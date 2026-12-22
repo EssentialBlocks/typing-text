@@ -2,10 +2,11 @@
 
 /**
  * Plugin Name:     Typing Text
+ * Plugin URI:      https://essential-blocks.com/
  * Description:     Make Your Website Interactive With Typing Text Animation
  * Version:         1.3.3
  * Author:          WPDeveloper
- * Author URI:      https://wpdeveloper.net
+ * Author URI:      https://wpdeveloper.com/
  * License:         GPL-3.0-or-later
  * License URI:     https://www.gnu.org/licenses/gpl-3.0.html
  * Text Domain:     typing-text
