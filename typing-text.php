@@ -9,9 +9,6 @@
  * License:         GPL-3.0-or-later
  * License URI:     https://www.gnu.org/licenses/gpl-3.0.html
  * Text Domain:     typing-text
- * Requires PHP:    7.4
- * Requires at least: 6.0
- * Tested up to:    7.1
  *
  * @package         typing-text
  */
