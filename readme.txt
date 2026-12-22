@@ -94,18 +94,14 @@ Yes, it will work with any standard WordPress theme.
 
 == Changelog ==
 
-= 1.3.3 - 17/12/2026 =
+= 1.3.3 - 22/12/2026 =
 * Fixed: Unsaved changes issue in editor
 * Fixed: Editor settings conflict with other Essential Blocks plugins
-* Improved: Security enhancements
-* Improved: Switch controls visibility in block settings
-* Improved: Compatibility with WordPress 7.2
-* Few minor bug fixes & improvements
-
-= 1.3.2 - 12/11/2026 =
 * Fixed: Frontend conflict with Essential Blocks
 * Fixed: Animation preview in editor
 * Improved: Security enhancements
+* Improved: Switch controls visibility in block settings
+* Improved: Compatibility with WordPress 7.2
 * Few minor bug fixes & improvements
 
 = 1.3.1 - 27/10/2026 =
